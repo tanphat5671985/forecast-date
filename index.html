@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siêu Máy Tính Dự Đoán Tương Lai 4.0</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="scanline"></div>
+    <nav class="navbar">
+        <div class="logo"><i class="fa-solid fa-microchip"></i> Peter-AI</div>
+        <ul class="nav-links">
+            <li><a href="#">Trang chủ</a></li>
+            <li><a href="#">Giờ Sao Hoả</a></li>
+            <li><a href="#">Tìm Kho Báu Trương Mỹ Lan</a></li>
+            <li><a href="#">Ý kiến với AI</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <header class="hero">
+            <h1>Hệ Thống <span class="ai-text">Trí Tuệ Vô Hạn</span></h1>
+            <p>Giải quyết vấn đề nan giải nhất nhân loại: Ngày mai là thứ mấy?</p>
+        </header>
+
+        <div class="glass-card" id="mainCard">
+            <div class="input-group">
+                <label>Xác nhận thực tại (Hôm nay):</label>
+                <select id="daySelect">
+                    <option value="Thứ Hai">Thứ Hai</option>
+                    <option value="Thứ Ba">Thứ Ba</option>
+                    <option value="Thứ Tư">Thứ Tư</option>
+                    <option value="Thứ Năm">Thứ Năm</option>
+                    <option value="Thứ Sáu">Thứ Sáu</option>
+                    <option value="Thứ Bảy">Thứ Bảy</option>
+                    <option value="Chủ Nhật">Chủ Nhật</option>
+                </select>
+            </div>
+
+            <button id="thinkBtn">
+                <i class="fa-solid fa-brain"></i> KÍCH HOẠT SIÊU MÁY TÍNH
+            </button>
+
+            <div id="loader" class="hidden">
+                <div class="ai-processing">
+                    <div class="spinner"></div>
+                    <div class="pulse"></div>
+                </div>
+                <p id="statusText">Đang khởi tạo hạt nhân...</p>
+                <div class="progress-bar"><div id="progressFill"></div></div>
+            </div>
+
+            <div id="result" class="hidden">
+                <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <h3>TÍNH TOÁN HOÀN TẤT</h3>
+                <div class="prediction-box">
+                    Dựa trên 15 tỷ tham số, ngày mai chắc chắn là:
+                    <h2 id="tomorrowResult">...</h2>
+                </div>
+                <p class="confidence">Độ tin cậy: <span id="percent">99.99999999%</span></p>
+                <small>Cảnh báo: Đừng hỏi lại, AI mệt rồi.</small>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
